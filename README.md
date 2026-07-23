@@ -121,6 +121,7 @@ The assistant listens to your voice, recognizes your command, and responds using
 ---
 ## 👨‍💻 Author
 **Piyush Ranjan**
+
 Developed as part of the **QSkill Python Developer Internship**.
 ---
 ## 📄 License
