@@ -123,4 +123,4 @@ The assistant listens to your voice, recognizes your command, and responds using
 
 ---
 ## 📄 License
-This project is developed for educational and learning purposes Python Developer.
+This project is developed for educational and learning purposes as Python Developer.
