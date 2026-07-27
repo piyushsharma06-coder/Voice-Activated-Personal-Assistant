@@ -2,8 +2,7 @@
 
 ## 📖 Project Overview
 
-Shivans is a Python-based Voice-Activated Personal Assistant developed as part of the **QSkill Python Developer Internship**.
-
+Shivans is a Python-based Voice-Activated Personal Assistant developed.
 The assistant uses **Speech Recognition** and **Text-to-Speech** technologies to interact with users. It can perform useful daily tasks such as telling the current time and date, checking the weather, reading the latest news, and managing reminders through voice commands.
 
 ---
@@ -122,7 +121,6 @@ The assistant listens to your voice, recognizes your command, and responds using
 ## 👨‍💻 Author
 **Piyush Ranjan**
 
-Developed as part of the **QSkill Python Developer Internship**.
 ---
 ## 📄 License
-This project is developed for educational and learning purposes as part of the QSkill Python Developer Internship.
+This project is developed for educational and learning purposes Python Developer.
